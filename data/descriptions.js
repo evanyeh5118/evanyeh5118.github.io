@@ -1,5 +1,6 @@
 // Define URLs in one place for easy management
 export const urls = {
+  loria: 'https://www.loria.fr/en/',
   centralesupelec: 'https://www.centralesupelec.fr/',
   nycu: 'https://www.nycu.edu.tw/',
   ipParis: 'https://www.ip-paris.fr/',
@@ -18,6 +19,7 @@ export const urls = {
 // Helper function to get display names for links
 function getDisplayName(key) {
     const names = {
+      loria: 'LORIA',
       centralesupelec: 'CentraleSupélec',
       nycu: 'National Yang-Ming Chiao Tung University (NYCU)',
       ipParis: 'IP Paris',
@@ -33,24 +35,22 @@ function getDisplayName(key) {
   }
 
 // Define description with placeholders
-export const heroDescription = 
-"I am a Taiwanese PhD student studying at {centralesupelec}, University Paris-Saclay, France, where \
-I focus on the joint design of control and communication in 5G/6G Tactile Internet, \
-under the supervision of my supervisor, {salah}, and my co-supervisor, {vineeth}.\n\n \
-I'm now in the {toast} project, a Doctoral Network under {marieSklodowskaCurie} training PhD candidates \
-across five European countries in the interdisciplinary field of the Tactile Internet—encompassing haptics, \
-teleoperation, edge intelligence, networking, machine learning, and open-source testbed development.\n\n \
-My research emphasizes the integration of control and communication systems to address \
-challenges in latency, reliability, and efficiency, enabling advanced applications \
-in next-generation networks. I'm also interested in the application of Deep learning and Reinforcement Learning in these fields.";
+export const heroDescription =
+  'I am a postdoctoral researcher from Taiwan, based at {loria} in Nancy, France. ' +
+  'I completed my PhD at {centralesupelec}, Université Paris-Saclay, under the supervision of {salah} and co-supervision of {vineeth}. ' +
+  'My doctoral research focused on the joint design of control and communication systems for the Tactile Internet over 5G and 6G networks.\n\n' +
+  'I carried out my doctoral research as part of {toast}, a network supported by the {marieSklodowskaCurie} that trains PhD candidates across five European countries. ' +
+  'The network brings together research in haptics, teleoperation, edge intelligence, networking, machine learning, and open-source testbed development.\n\n' +
+  'My research explores how control and communication can be designed together to make networked systems more responsive, reliable, and efficient. ' +
+  'I am also interested in using deep learning and reinforcement learning to address these challenges.';
 
 // Homepage profile card content. Keep visible profile details here so they can
 // be updated without editing the page markup.
 export const heroProfile = {
   eyebrow: 'Goal-Oriented Communication - Optimized Control - Learning',
   name: 'Yu Yeh',
-  title: 'PhD Student at L2S, CentraleSupélec',
-  institution: 'Université Paris-Saclay',
+  title: 'Postdoctoral Researcher at LORIA',
+  institution: 'Nancy, France',
   description: heroDescription,
   photo: {
     src: '/assets/images/profile_photo.jpg',
